@@ -11,4 +11,4 @@ Bot de automação de pagamentos desenvolvido para processar cobranças, monitor
 ## 🛠️ Tecnologias
 - **Linguagem:** `[JavaScript (Node.js)]`
 - **API / Gateway:** `[Discord REST API]`
-- **Banco de dados / Cache:** `Database (Banco de dados)`
+- **Banco de dados:** `Banco de dados (via ./db.js)`
