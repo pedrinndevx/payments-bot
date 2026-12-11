@@ -9,6 +9,6 @@ Bot de automação de pagamentos desenvolvido para processar cobranças, monitor
 - **Segurança e rastreabilidade:** Validação de assinaturas/tokens, prevenção de processamento duplicado e registro de logs.
 
 ## 🛠️ Tecnologias
-- **Linguagem:** `[Node.js]`
-- **API / Gateway:** `[Não tem.]`
+- **Linguagem:** `[JavaScript (Node.js)]`
+- **API / Gateway:** `[Discord REST API]`
 - **Banco de dados / Cache:** `Database (Banco de dados)`
