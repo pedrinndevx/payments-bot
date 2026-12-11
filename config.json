@@ -1,0 +1,15 @@
+{
+  "clientId": "ID DO SEU BOT",
+  "pixChave": "SUA CHAVE PIX",
+  "pixNome": "NOME COMPLETO",
+  "pixCidade": "CIDADE",
+  "cargoStaffId": "ID DO CARGO STAFF",
+  "categoriaTicketsId": "ID CATEGORIA TICKETS",
+  "canalLogsId": "CANAL LOGS ID",
+  "tokenCriptografado": {
+    "algoritmo": "aes-256-gcm",
+    "iv": "HkJ7l8gauiU0gFw0",
+    "tag": "wmLD/mX1q7C3WMQ0yU7NlA==",
+    "dados": "ly/YoqcDCI/YuirDNo585isV5/wjWpxrJxnjcRpcpVvrsOePeybplF4p000bksvL3rjN18CCMx4yJ3BC42OqgZsKWoKIVFS3"
+  }
+}

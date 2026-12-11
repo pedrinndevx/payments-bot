@@ -1,0 +1,5 @@
+.env
+work/
+loja.sqlite
+loja.sqlite-shm
+loja.sqlite-wal
